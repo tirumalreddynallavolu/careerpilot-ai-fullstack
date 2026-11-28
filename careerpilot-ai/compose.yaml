@@ -1,0 +1,13 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: careerpilot
+      POSTGRES_USER: careerpilot
+      POSTGRES_PASSWORD: careerpilot
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - careerpilot_data:/var/lib/postgresql/data
+volumes:
+  careerpilot_data:
